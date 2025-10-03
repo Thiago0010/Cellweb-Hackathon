@@ -1,0 +1,207 @@
+html{
+    background-color: #1b1a1a;
+}
+  html {
+    margin: 0;
+    height: 100vh;
+
+    /* Faz o quadriculado */
+    background-image:
+      linear-gradient(to right, #333333 1px, transparent 1px),
+      linear-gradient(to bottom, #333333 1px, transparent 1px);
+    background-size: 168px 168px; /* tamanho dos quadrados */
+  }
+.logo{
+width: 166px;
+height: 56px;
+}
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+      color: white;
+    }
+
+    .left {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .left a {
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+    }
+
+    button {
+      color: white;
+      cursor: pointer;
+      background: none;
+      border: none;
+      font-family: 'inter';
+      font-size: 20px;
+    }
+
+    button:hover {
+      transition: color 1s ease;
+      color: rgb(157, 132, 209);
+    }
+        .center {
+      display: flex;
+      align-items: center;
+      gap: 100px;
+      position: absolute;
+      left: 40%;
+      transform: translateX(-50%);
+    }
+    .right {
+      margin-right: 40px;
+    }
+    .center img{
+      margin-right: 180px;
+    }
+    html{
+      margin-top: 15px;
+    }
+    header a{
+      color: white;
+      text-decoration: none;
+      font-size: 20px;
+      font-family: 'Inter';
+    }
+    header a:hover{
+            transition: color 1s ease;
+      color: rgb(157, 132, 209);
+    }
+    .right button{
+      position: relative;
+      top: -8px;
+      margin-right: 300px;
+    }
+    .a{
+      color: white;
+      font-family: 'Inter';
+      font-size: 80px;
+      margin-left: 230px;
+      position: relative;
+      bottom: -100px;
+    }
+    .a span{
+      color: rgb(175, 148, 231);
+    }
+        .b{
+      color: white;
+      font-family: 'Inter';
+      font-size: 80px;
+      margin-left: 690px;
+      position: relative;
+      bottom: -100px;
+    }
+.icon2 {
+    position: absolute;
+    bottom: 400px; 
+    left: 1450px;
+    width: 352px;
+    height: 352px; 
+}
+.ab{
+  font-family: 'League Spartan';
+  color: white;
+  font-size: 25px;
+  position: relative;
+  bottom: -90px;
+  left: 220px;
+}
+.p1 p{
+  font-family: 'Inter';
+  font-size: 35px;
+  color: white;
+  position: relative;
+  bottom: -150px;
+  left: 800px;
+}
+.p1 a{
+  text-decoration: none;
+  font-family: 'Inter';
+  font-size: 25px;
+  color: white;
+  border: 2px solid white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  position: relative;
+  bottom: -200px;
+  left: 700px;
+  margin-right: 20px;
+  gap: 30px;
+}
+
+.p1 a:hover{
+      transition: 1s ease background-color;
+      background-color: rgb(157, 132, 209);
+}
+.p2{
+  font-family: 'Inter';
+  color: white;
+}
+.red{
+  color: #E03B3B
+}
+.purple{
+  color: #9D84D1
+}
+.green{
+  color: #4bbf53;
+}
+.sec1{
+  position: relative;
+  right: -300px;
+  bottom: -200px;
+}
+.sec2{
+  position: relative;
+  right: -1200px;
+  bottom: 50px;
+}
+.sec1 h1{
+  font-size: 57px;
+}
+.sec1 h3{
+  font-size: 30px;
+}
+.sec1 ul {
+  list-style-type: none;
+}
+.sec1 ul li::before {
+  content: "➜ ";
+  color: inherit;
+  margin-right: 8px;
+}
+.sec1 ul{
+  font-size: 20px;
+  line-height: 1.6;
+  position: relative;
+  bottom: -20px;
+}
+/* oi */
+.sec2 h1{
+  font-size: 57px;
+}
+.sec2 h3{
+  font-size: 30px;
+}
+.sec2 ul {
+  list-style-type: none;
+}
+.sec2 ul li::before {
+  content: "➜ ";
+  color: inherit;
+  margin-right: 8px;
+}
+.sec2 ul{
+  font-size: 20px;
+  line-height: 1.6;
+  position: relative;
+  bottom: -20px;
+}
